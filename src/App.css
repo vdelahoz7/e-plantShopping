@@ -1,0 +1,64 @@
+/* Landing page background for Paradise Nursery */
+.background-image {
+  background-color: #1d3b2a;
+  background-image:
+    linear-gradient(rgba(12, 30, 20, 0.72), rgba(12, 30, 20, 0.72)),
+    url('https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Hivernacle_tropical_del_Jard%C3%AD_Bot%C3%A0nic_de_Val%C3%A8ncia%2C_interior.JPG/1920px-Hivernacle_tropical_del_Jard%C3%AD_Bot%C3%A0nic_de_Val%C3%A8ncia%2C_interior.JPG');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.landing-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 3rem 1.5rem;
+}
+
+.landing-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 4rem;
+  width: 100%;
+  max-width: 70rem;
+}
+
+.landing-intro {
+  color: #fff;
+}
+
+.landing-intro h1 {
+  margin: 0;
+  font-size: clamp(2.25rem, 5vw, 3.75rem);
+  line-height: 1.1;
+}
+
+.landing-tagline {
+  margin: 1rem 0 2rem;
+  font-size: 1.25rem;
+}
+
+.get-started-button {
+  padding: 0.9rem 2rem;
+  border: 0;
+  border-radius: 8px;
+  background: #fff;
+  color: var(--green-900);
+  font-size: 1.1rem;
+  font-weight: 700;
+  transition: background-color 0.2s;
+}
+
+.get-started-button:hover {
+  background: var(--green-100);
+}
+
+@media (max-width: 768px) {
+  .landing-content {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+}

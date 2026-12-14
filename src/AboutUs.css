@@ -1,0 +1,26 @@
+.about-us {
+  max-width: 34rem;
+  color: #fff;
+  line-height: 1.6;
+}
+
+.about-us-lead {
+  margin: 0 0 1.25rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.about-us h2 {
+  margin: 1.25rem 0 0.25rem;
+  font-size: 1.05rem;
+}
+
+.about-us p,
+.about-us ul {
+  margin-top: 0;
+}
+
+.about-us ul {
+  margin-bottom: 0;
+  padding-left: 1.2rem;
+}
